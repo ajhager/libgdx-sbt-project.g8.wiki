@@ -1,0 +1,1 @@
+Welcome to the libgdx-sbt-project.g8 wiki!
