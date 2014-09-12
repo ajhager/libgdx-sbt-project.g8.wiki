@@ -22,6 +22,14 @@ Make sure you have Intellij Idea and the latest Scala plugin, then type:
 
 You can now open the project, then create an "Android Application" build config using the android module and an "Application" build config using the desktop module.
 
+If you get an error saying java.lang.NoClassDefFoundError: android/Keys$ProjectLayout, try upgrading the sbt-idea plugin to 1.7.0-SNAPSHOT in project/plugins.sbt:
+
+    resolvers += "Sonatype snapshots" at "https://oss.sonatype.org/content/repositories/snapshots/"
+
+    addSbtPlugin("com.github.mpeltonen" % "sbt-idea" % "1.7.0")
+
+Alternatively you can try downgrading sbt-idea to 1.5.1 or downgrading android-sdk-plugin to 1.3.1.
+
 ### Netbeans
 
 Add following line to your project/plugins.sbt file:
