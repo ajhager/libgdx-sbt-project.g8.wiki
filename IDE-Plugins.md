@@ -26,7 +26,7 @@ If you get an error saying java.lang.NoClassDefFoundError: android/Keys$ProjectL
 
     resolvers += "Sonatype snapshots" at "https://oss.sonatype.org/content/repositories/snapshots/"
 
-    addSbtPlugin("com.github.mpeltonen" % "sbt-idea" % "1.7.0")
+    addSbtPlugin("com.github.mpeltonen" % "sbt-idea" % "1.7.0-SNAPSHOT")
 
 Alternatively you can try downgrading sbt-idea to 1.5.1 or downgrading android-sdk-plugin to 1.3.1.
 
