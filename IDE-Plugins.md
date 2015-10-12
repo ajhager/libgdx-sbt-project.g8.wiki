@@ -10,7 +10,9 @@ Make sure you have Eclipse and the latest ScalaIDE plugin, then type:
 
     $ sbt eclipse
 
-### Intellij Idea
+### IntelliJ IDEA
+
+__NOTE: Latest versions of IntelliJ (>=14, with Scala plugin) will import SBT projects automatically, without any SBT plugins needed. If you are on older versions, read on.__
 
 Add following line to your project/plugins.sbt file:
 
